@@ -1,0 +1,7 @@
+asset_id,role,kind,version,engine,private_path,sha256,reference_text,rights,decision,notes
+T01,甲,portrait,v001,,,,,待確認,待選,正面與角度分開建檔
+V01,甲,voice,v001,,,,,待確認,待選,記錄原音取樣率與模型版本
+T02,乙,portrait,v001,,,,,待確認,待選,表情另列
+V02,乙,voice,v001,,,,,待確認,待選,保留參考字稿
+BG01,空景,room,v001,,,,,待確認,待選,標記窗向座位軸線
+P01,課本,prop,v001,,,,,待確認,待選,桌面與遞出兩狀態

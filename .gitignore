@@ -1,0 +1,16 @@
+# 只追蹤公開文件、檢查工具和去識別化示例
+*
+!/.gitignore
+!/*.md
+!/docs/
+!/docs/*.md
+!/templates/
+!/templates/*.csv
+!/templates/*.json
+!/templates/*.md
+!/examples/
+!/examples/film05.json
+!/tools/
+!/tools/*.py
+!/tests/
+!/tests/*.py

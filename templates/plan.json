@@ -1,0 +1,38 @@
+{
+  "title": "示例｜借用課本",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "hz": 48000,
+  "channels": 2,
+  "frames": 240,
+  "line_count": 2,
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 120,
+      "title": "提出請求",
+      "entry": "課本在桌面",
+      "action": "甲詢問，乙聆聽",
+      "exit": "甲收嘴，手留桌旁",
+      "lines": [
+        "D01"
+      ],
+      "intros": []
+    },
+    {
+      "id": "S02",
+      "start": 120,
+      "end": 240,
+      "title": "回應",
+      "entry": "甲閉嘴，乙看向甲",
+      "action": "乙答應，雙手遞出課本",
+      "exit": "甲接穩，乙放手",
+      "lines": [
+        "D02"
+      ],
+      "intros": []
+    }
+  ]
+}

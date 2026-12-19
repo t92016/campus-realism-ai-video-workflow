@@ -1,0 +1,46 @@
+{
+  "duration": 4,
+  "size": [
+    1024,
+    576
+  ],
+  "seed": 1204,
+  "steps": 14,
+  "easycache": false,
+  "style": "Realistic Taiwanese school film, warm window light, restrained expressions and natural proportions.",
+  "setting": "The camera faces the back of the classroom. Windows on frame right. One closed book on the desk.",
+  "first_frame": "first.png",
+  "subjects": [
+    {
+      "key": "A",
+      "desc": "A short-haired student on screen left, hands beside the desk"
+    },
+    {
+      "key": "B",
+      "desc": "A student on screen right with hands near the closed book"
+    }
+  ],
+  "audio": {
+    "fixed": {
+      "file": "fixed_48k.wav"
+    }
+  },
+  "shots": [
+    {
+      "at": null,
+      "camera": "The camera holds a static shot on a tripod.",
+      "action": "Starting from <Picture 1>, the student on the left shifts their eyes from the closed book to the other student. Their hands stay beside the desk. They ask a question quietly, then close their lips and wait. The student on the right listens with lips closed, then looks down at the book without picking it up.",
+      "dialogue": [
+        {
+          "subject": "A",
+          "line": "可以借我看一下嗎？",
+          "lang": "Chinese",
+          "offscreen": false,
+          "after": "The speaker closes their lips."
+        }
+      ]
+    }
+  ],
+  "soundscape": "Keep the timing and silence of the supplied track.",
+  "music": "N/A"
+}
